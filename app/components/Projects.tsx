@@ -8,7 +8,7 @@ import Link from "next/link";
 const projects = [
     {
         title: "AI RAG Chatbot SaaS",
-        description: "Retrieval-augmented chatbot SaaS with document upload, chunking and retrieval with sources. FastAPI backend with React/Vite frontend, SQLite/PostgreSQL storage and Docker support.",
+        description: "Upload a .txt or .md document and ask questions — the chatbot answers only from your documents, citing the exact sources it used. FastAPI backend with React/Vite frontend, Gemini/OpenAI support, and an offline fallback that works with no API key.",
         tags: ["FastAPI", "React", "Vite", "Python", "Docker"],
         demo: "#",
         github: "https://github.com/sidgotam/ai-rag-chatbot-saas",
@@ -16,7 +16,7 @@ const projects = [
     },
     {
         title: "Next.js + PostgreSQL SaaS Dashboard",
-        description: "Full-stack SaaS dashboard built with Next.js 14, TypeScript and Tailwind CSS, backed by PostgreSQL via Prisma, with JWT authentication and Docker setup.",
+        description: "Production-style SaaS dashboard with JWT auth (register/login, bcrypt-hashed passwords), role-aware project CRUD, and a stats API with stat cards for total, active, done and budget. Next.js 14 + TypeScript + Tailwind, Prisma/PostgreSQL, Docker-ready.",
         tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "JWT", "Docker"],
         demo: "#",
         github: "https://github.com/sidgotam/Next.js-PostgreSQL-SaaS-Dashboard-",
@@ -24,7 +24,7 @@ const projects = [
     },
     {
         title: "Nexora Student Hub",
-        description: "MERN stack student hub for Rajkiya Engineering College, Ambedkar Nagar — a central place for students to find resources, updates and campus information.",
+        description: "MERN student hub for Rajkiya Engineering College, Ambedkar Nagar — study resources, campus updates and student information in one place. Live in production and used by students.",
         tags: ["MongoDB", "Express", "React", "Node.js"],
         demo: "https://nexora-student-hub.vercel.app/",
         github: "https://github.com/sidgotam/Nexora-Student-Hub",
