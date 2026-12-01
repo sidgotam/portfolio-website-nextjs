@@ -49,7 +49,7 @@ export default function About() {
                             About <span className="text-primary">Me</span>
                         </h2>
                         <p className="text-text_secondary text-lg leading-relaxed mb-8">
-                            I am a passionate Web Developer, UI/UX Designer, and Creative Coder. I build intelligent, scalable, and performance-driven web applications. With a strong foundation in full-stack development and applied machine learning, I specialize in creating end-to-end systems — from responsive frontend interfaces to secure backend APIs and AI-powered solutions. My work blends modern web technologies with practical problem-solving to deliver real-world impact.
+                            I am a passionate Full-Stack Web Developer and Creative Coder. I build intelligent, scalable, and performance-driven web applications. With a strong foundation in full-stack development and applied machine learning, I specialize in creating end-to-end systems — from responsive frontend interfaces to secure backend APIs and AI-powered solutions. I hold a B.Tech in Information Technology from Rajkiya Engineering College, Ambedkar Nagar, and I am GATE 2026 Qualified in Computer Science &amp; Information Technology. My work blends modern web technologies with practical problem-solving to deliver real-world impact.
                         </p>
 
                         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { motion } from "framer-motion";
@@ -8,55 +7,53 @@ import Link from "next/link";
 
 const projects = [
     {
-        title: "Chatbot Using Gemini API ",
-        description: "Built interactive chatbot leveraging Google Gemini API for real-time query processing and conversational AI ",
-        tags: ["JavaScript", "HTML", "CSS", "Python", "AI"],
-        demo: "#", // Add link if available
+        title: "AI RAG Chatbot SaaS",
+        description: "Retrieval-augmented chatbot SaaS with document upload, chunking and retrieval with sources. FastAPI backend with React/Vite frontend, SQLite/PostgreSQL storage and Docker support.",
+        tags: ["FastAPI", "React", "Vite", "Python", "Docker"],
+        demo: "#",
+        github: "https://github.com/sidgotam/ai-rag-chatbot-saas",
+        image: null,
+    },
+    {
+        title: "Next.js + PostgreSQL SaaS Dashboard",
+        description: "Full-stack SaaS dashboard built with Next.js 14, TypeScript and Tailwind CSS, backed by PostgreSQL via Prisma, with JWT authentication and Docker setup.",
+        tags: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "JWT", "Docker"],
+        demo: "#",
+        github: "https://github.com/sidgotam/Next.js-PostgreSQL-SaaS-Dashboard-",
+        image: null,
+    },
+    {
+        title: "Nexora Student Hub",
+        description: "MERN stack student hub for Rajkiya Engineering College, Ambedkar Nagar — a central place for students to find resources, updates and campus information.",
+        tags: ["MongoDB", "Express", "React", "Node.js"],
+        demo: "https://nexora-student-hub.vercel.app/",
+        github: "https://github.com/sidgotam/Nexora-Student-Hub",
+        image: null,
+    },
+    {
+        title: "Deepfake Detection System",
+        description: "Machine learning system that detects deepfake media with 96% accuracy, using TensorFlow and Grad-CAM for explainable predictions.",
+        tags: ["Python", "TensorFlow", "Computer Vision", "Grad-CAM"],
+        demo: "#",
+        github: "https://github.com/sidgotam/Deepfake-Image-detection",
+        image: "/assets/deepfake.png",
+    },
+    {
+        title: "AI Chatbot with Google Gemini API",
+        description: "Interactive chatbot leveraging the Google Gemini API for real-time query processing and conversational AI.",
+        tags: ["JavaScript", "Python", "Google Gemini API", "AI"],
+        demo: "#",
         github: "https://github.com/sidgotam/Chatbot",
         image: "/assets/chatbot.png",
     },
     {
-        title: " College Sports Council Website",
-        description: "A high-conversion landing page template with modern animations and responsive design.",
+        title: "Sports Council Website, REC Ambedkar Nagar",
+        description: "Official website for the Sports Council of Rajkiya Engineering College, Ambedkar Nagar, showcasing council events, teams and sports activities.",
         tags: ["HTML", "CSS", "JavaScript", "GSAP"],
         demo: "https://sportscouncilrecabn.netlify.app/",
         github: "https://github.com/sidgotam/Sports-Council-Website",
         image: "/assets/sport.jpg",
     },
-    {
-        title: "Deepfake Detection",
-        description: "A machine learning project designed to detect deepfake media with high accuracy.",
-        tags: ["Python", "ML", "Computer Vision"],
-        demo: "#",
-        github: "https://github.com/sidgotam",
-        image: "/assets/deepfake.png",
-    },
-    {
-        title: "Netflix Clone",
-        description: "A responsive Netflix Clone built using HTML, CSS, and JavaScript, designed to replicate the core UI and user experience of the original Netflix platform.",
-        tags: ["HTML", "CSS", "JavaScript"],
-        demo: "#",
-        github: "https://github.com/sidgotam/Netflix-Clone",
-        image: "/assets/Netflix.png",
-    },
-    {
-        title: "To-Do List App",
-        description: "A productivity application for managing tasks efficiently with local storage support.",
-        tags: ["React", "Vite", "JavaScript", "HTML", "CSS","CRUD Operations"],
-        demo: "#",
-        github: "https://github.com/sidgotam/todo-list",
-        image: "/assets/todolist.jpg",
-    },
-
-    {
-        title: "Landing Page",
-        description: "A high-conversion landing page template with modern animations and responsive design.",
-        tags: ["HTML", "CSS", "JavaScript", "GSAP"],
-        demo: "#",
-        github: "https://github.com/sidgotam/Landing-Page",
-        image: "/assets/Landingpage.jpg",
-    },
-
 ];
 
 export default function Projects() {
@@ -89,12 +86,20 @@ export default function Projects() {
                             className="group bg-white/5 border border-white/10 rounded-2xl overflow-hidden hover:border-primary/50 transition-all hover:-translate-y-1"
                         >
                             <div className="relative h-48 w-full bg-gradient-to-br from-primary/30 to-accent/30">
-                                <Image
-                                    src={project.image}
-                                    alt={project.title}
-                                    fill
-                                    className="object-cover transition-transform group-hover:scale-110"
-                                />
+                                {project.image ? (
+                                    <Image
+                                        src={project.image}
+                                        alt={project.title}
+                                        fill
+                                        className="object-cover transition-transform group-hover:scale-110"
+                                    />
+                                ) : (
+                                    <div className="absolute inset-0 flex items-center justify-center px-6 text-center">
+                                        <span className="text-xl font-bold text-white/90">
+                                            {project.title}
+                                        </span>
+                                    </div>
+                                )}
                             </div>
 
                             <div className="p-6">
@@ -117,13 +122,15 @@ export default function Projects() {
                                 </div>
 
                                 <div className="flex items-center gap-4">
-                                    <Link
-                                        href={project.demo}
-                                        target="_blank"
-                                        className="flex items-center gap-2 text-sm text-white hover:text-primary transition-colors"
-                                    >
-                                        <ExternalLink size={16} /> Live Demo
-                                    </Link>
+                                    {project.demo !== "#" && (
+                                        <Link
+                                            href={project.demo}
+                                            target="_blank"
+                                            className="flex items-center gap-2 text-sm text-white hover:text-primary transition-colors"
+                                        >
+                                            <ExternalLink size={16} /> Live Demo
+                                        </Link>
+                                    )}
                                     <Link
                                         href={project.github}
                                         target="_blank"

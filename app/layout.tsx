@@ -9,8 +9,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
 
 export const metadata: Metadata = {
-    title: "Siddhartha Kumar | Web Developer",
-    description: "Portfolio of Siddhartha Kumar, a premium Web Developer building modern web experiences.",
+    title: "Siddhartha Kumar | Full-Stack Developer",
+    description: "Portfolio of Siddhartha Kumar, a Full-Stack Developer building modern web applications with Next.js, React and FastAPI. B.Tech (IT), GATE 2026 Qualified (CS & IT).",
 };
 
 export default function RootLayout({
