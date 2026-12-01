@@ -7,21 +7,33 @@ import { Calendar, Briefcase } from "lucide-react";
 const experiences = [
     {
         role: "Web Development Intern",
-        company: "Cognifyz",
+        company: "Cognifyz Technologies",
         period: "December 2025 - January 2026",
         description: "Completed a Web Development Internship at Cognifyz Technologies, where I worked on real-world web applications and strengthened my skills in frontend and backend development. During this period, I focused on writing clean, structured code, improving UI responsiveness, and collaborating effectively on assigned tasks.",
+    },
+    {
+        role: "C++ Development Intern",
+        company: "CodSoft",
+        period: "October 2023 - November 2023",
+        description: "Completed a C++ Development Internship at CodSoft, where I worked on C++ programming tasks and strengthened my problem-solving and object-oriented programming skills.",
+    },
+    {
+        role: "GATE 2026 Qualified (CS & IT)",
+        company: "Graduate Aptitude Test in Engineering",
+        period: "2026",
+        description: "Qualified GATE 2026 in Computer Science & Information Technology.",
     },
     {
         role: "Freelance Web Developer",
         company: "Self-Employed",
         period: "2023 - 2024",
-        description: "Built responsive websites for local businesses and improved their SEO rankings. utilized Tailwind CSS for rapid UI development.",
+        description: "Built responsive websites for local businesses.",
     },
     {
-        role: "Information Technology Undergraduate",
+        role: "B.Tech, Information Technology",
         company: "Rajkiya Engineering College, Ambedkar Nagar",
         period: "2022 - 2026",
-        description: "Pursuing B.Tech with strong academic foundation in Algorithms, Data Science, Machine Learning, Web Technologies, and Database Systems."
+        description: "Completed B.Tech in Information Technology (71.68%) with a strong academic foundation in Algorithms, Data Science, Machine Learning, Web Technologies, and Database Systems."
     }
 ];
 

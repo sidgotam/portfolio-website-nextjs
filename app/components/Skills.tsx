@@ -3,29 +3,29 @@
 
 import { motion } from "framer-motion";
 import {
-    Code2, Database, Layout, Smartphone, Terminal, Wrench
+    Code2, Database, Layout, Wrench
 } from "lucide-react";
 
 const skillCategories = [
     {
         title: "Languages",
         icon: Code2,
-        skills: ["Python", "C/C++", "JavaScript", "HTML/CSS", "PHP", "SQL (MySQL)"],
+        skills: ["TypeScript", "JavaScript", "Python", "C/C++", "HTML/CSS", "SQL"],
     },
     {
         title: "Frameworks & Libraries",
         icon: Layout,
-        skills: ["React", "Node.js", "Flask", "Bootstrap", "TensorFlow", "scikit-learn"],
+        skills: ["React", "Next.js", "Node.js", "Express", "FastAPI", "Flask", "TensorFlow", "scikit-learn"],
     },
     {
-        title: "Technologies",
-        icon: Terminal,
-        skills: ["Machine Learning", "Deep Learning", "CNNs", "Data Science", "REST APIs", "Git", "WordPress"],
+        title: "Databases & Backend",
+        icon: Database,
+        skills: ["PostgreSQL", "MongoDB", "Prisma", "REST APIs", "JWT", "Machine Learning", "Deep Learning"],
     },
     {
         title: "Tools",
         icon: Wrench,
-        skills: ["Google Gemini API", "Kali Linux", "MS Excel", "Jupyter Notebook", "VS Code"],
+        skills: ["Tailwind CSS", "Docker", "Git", "Google Gemini API", "Jupyter Notebook", "VS Code"],
     },
 ];
 

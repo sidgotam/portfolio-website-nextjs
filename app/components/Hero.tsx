@@ -48,6 +48,15 @@ export default function Hero() {
                     across devices and browsers.
                 </motion.p>
 
+                <motion.p
+                    initial={{ opacity: 0, y: 20 }}
+                    animate={{ opacity: 1, y: 0 }}
+                    transition={{ duration: 0.5, delay: 0.25 }}
+                    className="text-text_secondary text-base md:text-lg max-w-2xl mx-auto mb-10"
+                >
+                    B.Tech (IT) · GATE 2026 Qualified (CS &amp; IT)
+                </motion.p>
+
                 <motion.div
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
