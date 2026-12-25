@@ -19,7 +19,7 @@ export default function Footer() {
                     <Link href="https://github.com/sidgotam" target="_blank" className="text-text_secondary hover:text-primary transition-colors">
                         <Github size={20} />
                     </Link>
-                    <Link href="https://www.linkedin.com/in/siddhartha-kumar-ab7846260/" target="_blank" className="text-text_secondary hover:text-primary transition-colors">
+                    <Link href="https://www.linkedin.com/in/sidgautam04/" target="_blank" className="text-text_secondary hover:text-primary transition-colors">
                         <Linkedin size={20} />
                     </Link>
                     <Link href="https://www.instagram.com/siddgautamm/" target="_blank" className="text-text_secondary hover:text-primary transition-colors">

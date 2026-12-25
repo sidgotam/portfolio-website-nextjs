@@ -24,9 +24,9 @@ const projects = [
     },
     {
         title: "Nexora Student Hub",
-        description: "MERN student hub for Rajkiya Engineering College, Ambedkar Nagar — study resources, campus updates and student information in one place. Live in production and used by students.",
+        description: "MERN student hub for Rajkiya Engineering College, Ambedkar Nagar — study resources, campus updates and student information in one place.",
         tags: ["MongoDB", "Express", "React", "Node.js"],
-        demo: "https://nexora-student-hub.vercel.app/",
+        demo: "#",
         github: "https://github.com/sidgotam/Nexora-Student-Hub",
         image: null,
     },
